@@ -18,3 +18,7 @@
 /unityLibrary/xrmanifest.androidlib/.cxx/
 /unityLibrary/xrmanifest.androidlib/.gradle/
 /unityLibrary/xrmanifest.androidlib/build/
+
+# VibeLab local release state and publishing assets
+/.vibelab/
+/assets/

@@ -1,0 +1,39 @@
+# PICO Vibe Lab release configuration
+app:
+  id: "7720666398501928996"
+  name: "NeuroVR"
+  slogan: "PICO XR 立体全息神经网络可视化"
+  description: |-
+    【PICO Space Program 参赛作品】
+    NeuroVR 是一款运行在 PICO XR 上的立体全息神经网络可视化应用：在真实 3D 空间中观察 2-4-2 神经网络、输入/隐藏/输出三层节点与连接光束，配合全息图表、实时 HUD 运算详情与 3D 决策边界，让神经网络的前向传播、损失与梯度更新直观可见。
+    应用包含四个可交互模块：预备知识、线性回归、Softmax 回归与多层感知机；提供教学 Learn 与使用 Use 两种模式，支持手柄射线交互、六自由度头显追踪、右摇杆旋转全息模型以及实时数值与公式联动。所有示例数据均为自行构造的合成数据。
+  tags:
+    - vibelab_server_vibe_app_tag_education
+  category: application
+  icon: assets/vibelab/icon.jpg
+  landscape: assets/vibelab/landscape.png
+  detail_images:
+    - assets/vibelab/detail-1.png
+    - assets/vibelab/detail-2.png
+    - assets/vibelab/detail-3.png
+    - assets/vibelab/detail-4.png
+    - assets/vibelab/detail-5.png
+  videos:
+    - file: "assets/vibelab/NeuroVR_Demo_1080p.mp4"
+      cover: "assets/vibelab/video-cover.png"
+
+version:
+  name: "1.0.0"
+  notes: "首个版本：PICO XR 立体全息神经网络可视化，包含四个可交互模块、双模式界面、实时 HUD 运算详情与 3D 决策边界。"
+  contact_email: ""
+  review_notes: ""
+
+build:
+  repo_url: "https://github.com/Orabla/NeuroVR-Android"
+  repo_visibility: public
+  tech_stack: unity
+  ai_tool: "DeepSeek Harness"
+  ai_model: "DeepSeek V4.1"
+  features:
+    - controller_support
+  teammates: []
